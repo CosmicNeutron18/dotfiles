@@ -59,7 +59,7 @@ local menu = "fuzzel"
 hl.on("hyprland.start", function()
   hl.exec_cmd("waybar")
   hl.exec_cmd("mako")
-  hl.exec_cmd("swaybg -c " .. theme.base)
+  hl.exec_cmd("swaybg -i $HOME/Pictures/Wallpapers/knight-building.png -m fill")
   hl.exec_cmd("systemctl --user start hyprpolkitagent")
 end)
 

@@ -16,7 +16,7 @@
 -- You can (and should!!) split this configuration into multiple files
 -- Create your files separately and then require them like this:
 -- require("myColors")
-
+local theme = require("theme")
 
 ------------------
 ---- MONITORS ----
@@ -59,6 +59,7 @@ local menu = "fuzzel"
 hl.on("hyprland.start", function()
   hl.exec_cmd("waybar")
   hl.exec_cmd("mako")
+  hl.exec_cmd("swaybg -c " .. theme.base)
   hl.exec_cmd("systemctl --user start hyprpolkitagent")
 end)
 
@@ -104,8 +105,8 @@ hl.config({
         border_size = 2,
 
         col = {
-            active_border   = { colors = {"rgba(33ccffee)", "rgba(00ff99ee)"}, angle = 45 },
-            inactive_border = "rgba(595959aa)",
+            active_border   = { colors = { theme.mauve, theme.blue }, angle = 45 },
+            inactive_border = theme.surface1,
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -218,8 +219,8 @@ hl.config({
 
 hl.config({
     misc = {
-        force_default_wallpaper = -1,    -- Set to 0 or 1 to disable the anime mascot wallpapers
-        disable_hyprland_logo   = false, -- If true disables the random hyprland logo / anime girl background. :(
+        force_default_wallpaper = 0,    -- Set to 0 or 1 to disable the anime mascot wallpapers
+        disable_hyprland_logo   = true, -- If true disables the random hyprland logo / anime girl background. :(
     },
 })
 

@@ -1,0 +1,20 @@
+# Typography & layout
+font=JetBrainsMono Nerd Font 10
+width=320
+margin=10
+padding=12
+border-size=2
+border-radius=8
+
+# Catppuccin Mocha colors
+background-color=#1e1e2e
+text-color=#cdd6f4
+border-color=#cba6f7
+
+# Auto-close normal notifications after 5 seconds (5000 ms)
+default-timeout=5000
+
+# Critical alerts get a red border and stay until you click them
+[urgency=high]
+border-color=#f38ba8
+default-timeout=0

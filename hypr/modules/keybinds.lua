@@ -13,6 +13,7 @@ hl.bind("ALT + F4",        hl.dsp.exec_cmd("$HOME/dotfiles/scripts/powermenu.sh"
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd('sel=$(cliphist list | fuzzel --dmenu --prompt="Clip > ") && [ -n "$sel" ] && printf "%s\n" "$sel" | cliphist decode | wl-copy'))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())

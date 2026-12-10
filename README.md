@@ -20,6 +20,9 @@ Designed for keyboard-driven productivity on resource-constrained hardware.
 | Notifications | Mako | Low-RAM Wayland notification daemon |
 | Wallpaper | swaybg | Static wallpaper rendering with minimal memory footprint |
 | Screenshots | `grim` + `slurp` + `wl-clipboard` | Saves PNGs & copies straight to clipboard |
+| Clipboard | `cliphist` + `fuzzel` | Searchable Wayland clipboard history |
+| Lock & Idle | `hyprlock` + `hypridle` | Catppuccin lock screen + staged auto-dim/sleep |
+| Shell | Bash (`.bashrc`) | Pure-Bash Git branch prompt + aliases |
 
 ## Resource Optimizations
 - Disabled Hyprland `blur` and `shadow` to reduce Intel HD 620 memory bandwidth & battery drain.
@@ -41,6 +44,8 @@ Designed for keyboard-driven productivity on resource-constrained hardware.
 | `SUPER + S` | Toggle scratchpad (`+ SHIFT` moves window) |
 | `ALT + F4` | Custom Fuzzel power menu (`Shutdown` / `Suspend` / `Reboot` / `Logout`) |
 | `Print` / `SUPER + Print` | Region / Fullscreen screenshot (file + clipboard) |
+| `SUPER + L` | Lock screen (`hyprlock`) |
+| `SUPER + SHIFT + V` | Clipboard history (`cliphist` + `fuzzel`) |
 
 ## Repository Structure
 - `hypr/` — `hyprland.lua`, swappable `theme.lua`, and `modules/` (`appearance`, `input`, `keybinds`, `screenshots`, `rules`)
@@ -49,5 +54,7 @@ Designed for keyboard-driven productivity on resource-constrained hardware.
 - `fuzzel/` — `fuzzel.ini`
 - `mako/` — `config`
 - `scripts/` — `powermenu.sh`
+- `hypr/` — `hyprland.lua`, swappable `theme.lua`, `hyprlock.conf`, `hypridle.conf`, and `modules/` (`appearance`, `input`, `keybinds`, `screenshots`, `rules`)
+- `bash/` — `.bashrc` (Catppuccin prompt with Git branch + aliases)
 
 Managed via Git and connected to `~/.config/` using Linux symbolic links (`ln -s`).

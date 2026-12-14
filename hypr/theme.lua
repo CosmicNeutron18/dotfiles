@@ -4,6 +4,8 @@
 
 return {
     name     = "Catppuccin Mocha",
+    cursor   = "catppuccin-macchiato-dark-cursors",
+    cursor_size = "24",
     base     = "#1e1e2e", -- deep dark background
     mantle   = "#181825",
     surface0 = "#313244",

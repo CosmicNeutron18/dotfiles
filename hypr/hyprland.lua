@@ -29,7 +29,6 @@ hl.env("XCURSOR_SIZE", theme.cursor_size)
 hl.env("HYPRCURSOR_THEME", theme.cursor)
 hl.env("HYPRCURSOR_SIZE", theme.cursor_size)
 hl.env("QT_QPA_PLATFORMTHEME", "kde")
-hl.env("QT_QPA_PLATFORMTHEME", "kde")
 
 -- Load Modules
 require("modules.appearance")

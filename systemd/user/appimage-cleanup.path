@@ -1,0 +1,11 @@
+[Unit]
+Description=Watch for new or updated AppImage shortcuts
+
+[Path]
+PathChanged=%h/.local/share/applications
+TriggerLimitIntervalSec=10s
+TriggerLimitBurst=1
+Unit=appimage-cleanup.service
+
+[Install]
+WantedBy=default.target

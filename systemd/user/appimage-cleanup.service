@@ -1,0 +1,6 @@
+[Unit]
+Description=Clean up old AppImage versions after AppImageLauncher updates
+
+[Service]
+Type=oneshot
+ExecStart=%h/dotfiles/scripts/cleanup-old-appimages.sh

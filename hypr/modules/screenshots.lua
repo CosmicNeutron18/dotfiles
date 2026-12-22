@@ -1,7 +1,7 @@
--- Screenshot keybindings using grim, slurp, and wl-copy
+-- Screenshot shortcuts via ~/dotfiles/scripts/screenshot.sh
 
--- Press PrintScreen: select area -> save to Pictures/Screenshots + copy to clipboard
-hl.bind("Print", hl.dsp.exec_cmd('GEOM=$(slurp) && FILE=~/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png && grim -g "$GEOM" "$FILE" && wl-copy < "$FILE"'))
+-- Print: Spectacle-style frozen screen editor (crop, arrows, blur, text)
+hl.bind("Print", hl.dsp.exec_cmd("$HOME/dotfiles/scripts/screenshot.sh edit"))
 
--- Press SUPER + PrintScreen: full screen -> save to Pictures/Screenshots + copy to clipboard
-hl.bind("SUPER + Print", hl.dsp.exec_cmd('FILE=~/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png && grim "$FILE" && wl-copy < "$FILE"'))
+-- SUPER + Print: instant silent fullscreen screenshot to Screenshots/Direct + clipboard
+hl.bind("SUPER + Print", hl.dsp.exec_cmd("$HOME/dotfiles/scripts/screenshot.sh direct"))

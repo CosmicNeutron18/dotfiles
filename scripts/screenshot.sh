@@ -17,7 +17,6 @@ case "${1:-}" in
     "edit")
         # Pipe uncompressed PPM directly to satty for instant startup
             grim -t ppm - | GSK_RENDERER=gl satty \
-
             --filename - \
             --fullscreen \
             --initial-tool crop \

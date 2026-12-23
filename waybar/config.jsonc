@@ -79,7 +79,9 @@
         "format": "{icon} BAT {capacity}%",
         "format-charging": "\uf0e7 CHG {capacity}%",
         "format-plugged": "\uf0e7 AC {capacity}%",
-        "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"]
+        "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"],
+        "on-click": "$HOME/dotfiles/scripts/powerprofile.sh",
+        "on-click-right": "$HOME/dotfiles/scripts/powerprofile.sh next"
     },
 
     "tray": {

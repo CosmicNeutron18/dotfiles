@@ -18,6 +18,7 @@ hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd('sel=$(cliphist list | fuzzel
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
+hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd("$HOME/dotfiles/scripts/powerprofile.sh"))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))
 
 -- Move focus with SUPER + arrow keys
